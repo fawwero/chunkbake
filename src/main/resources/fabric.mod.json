@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "chunkbake",
+  "version": "1.1.0",
+  "name": "ChunkBake",
+  "description": "По нажатию F8 блокирует управление, опускает камеру в пол и спирально предпрогружает 1024 чанка вокруг игрока. Работает в одиночной игре, LAN и на Fabric-серверах (нужен на клиенте и сервере). Лимит прорисовки: 128 чанков.",
+  "authors": [
+    "fawwero"
+  ],
+  "license": "MIT",
+  "icon": "assets/chunkbake/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.chunkbake.ChunkBakeMod"
+    ],
+    "client": [
+      "com.chunkbake.ChunkBakeClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": ">=26.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "contact": {
+    "homepage": "https://github.com/fawwero/chunkbake",
+    "sources": "https://github.com/fawwero/chunkbake",
+    "issues": "https://github.com/fawwero/chunkbake/issues"
+  }
+}
